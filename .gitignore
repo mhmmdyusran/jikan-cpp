@@ -1,0 +1,37 @@
+# Build directory
+build/
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.so
+*.lib
+*.dll
+
+# Executables
+*.exe
+*.out
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependency files
+*.d
+
+# Compiled examples
+examples/*.exe
+
+# Test outputs
+test_results/
+*.log
